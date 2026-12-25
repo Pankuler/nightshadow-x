@@ -1,16 +1,18 @@
 # 夜影·X 离线可玩版（代号：夜影 0.1.3）
 
-本仓库提供《代号：夜影》0.1.3 的离线可玩版 APK 备份，纯个人存档用途。
+《代号：夜影》0.1.3 离线可玩版 APK 的个人备份。
 
 ## 下载
 
-👉 **[点击下载最新 APK（Releases）](../../releases/latest)**
+👉 **[点击下载 APK（v0.1.3）](https://github.com/Pankuler/nightshadow-x/releases/download/v0.1.3/NightShadow-X-v0.1.3.apk)**
+
+（也可以到 [Releases 页面](../../releases/latest) 查看）
 
 ## 文件信息
 
 | 项 | 值 |
 |---|---|
-| 文件名 | `夜影_完整版.apk` |
+| 下载文件名 | `NightShadow-X-v0.1.3.apk`（即 `夜影_完整版.apk`） |
 | 大小 | 347,305,981 字节（约 331 MB） |
 | SHA-256 | `3D146380879823975FB41048F4070CBB420D3610CC8BA8A690CE6A74195FE0A2` |
 | 包名 | `com.chillyroom.nightshadowgame` |
